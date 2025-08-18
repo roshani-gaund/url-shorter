@@ -11,6 +11,29 @@
         h1 {
             color: #333;
         }
+        input{
+            color: #555;
+            width:50vh;
+            height: 4vh;
+        }
+        button{
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        label{
+            color: #333;
+            font-weight: bold;
+            font-size: larger;
+        }
+        table{
+            width: 60%;
+            margin: 20px auto;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
         </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,6 +48,7 @@
     <form method="POST" action="/url">
         <label for="url">Enter URL to shorten:</label>
         <input type="text"  name="url" placeholder="https://example.com" required>
+
         <button type="submit">Shorten URL</button>
     </form>
    </div>
