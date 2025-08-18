@@ -11,7 +11,9 @@ async function handleGenerateNewShortURL(req,res) {
         redirectUrl: body.url,
         visitHistory: []
     });
-    return res.status(201).json({shortId: shortId});
+
+    return res.render("home",{shortId: shortId});
+  
 };
 async function handleGetAnalytics(req, res) {
     const shortId = req.params.shortId;
